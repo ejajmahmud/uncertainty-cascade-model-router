@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uncertainty-cascade-model-router"
+version = "0.1.0"
+description = "Routes prompts from fast small models to frontier models using log-prob margin entropy, JSON schema checks, and per-session cost budgets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+uncertainty-cascade-model-router = "uncertainty_cascade_model_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["uncertainty_cascade_model_router*"]
